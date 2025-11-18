@@ -1,47 +1,4 @@
 
-# System Features
-## Diagrama de casos de uso
-<img width="1524" height="924" alt="image" src="https://github.com/user-attachments/assets/9f778d42-b4e3-4917-aee7-db8018be10f2" />
-
-## Diagrama de clases
-<img width="1940" height="3992" alt="image" src="https://github.com/user-attachments/assets/fa54771c-2900-4f7a-ab96-20f3990767f9" />
-
-## Diagrama de secuencia
-
-### Primer diagrama
-Voluntario → Sistema: Iniciar sesión
-
-Sistema → BD: Validar credenciales
-
-BD → Sistema: Credenciales válidas
-
-Sistema → Voluntario: Acceso permitido
-
-
-### Segundo diagrama
-Voluntario → Sistema: Solicitar inscripción (Proyecto X)
-
-Sistema → Organización: Notificar solicitud
-
-Organización → Sistema: Aprobar/Rechazar inscripción
-
-Sistema → BD: Actualizar estado
-
-Sistema → Voluntario: Enviar correo de confirmación
-
-## Diagrama de actividades
-**Proceso:** Registro de horas y emisión de certificados.
-<img width="2328" height="2568" alt="image" src="https://github.com/user-attachments/assets/c72f69eb-6cdc-4635-94ab-7a8f95215c2d" />
-
-## Diagrama de despliegue
-<img width="1076" height="2324" alt="image" src="https://github.com/user-attachments/assets/4cf8484c-0d96-438a-ae55-c213a4e38730" />
-
-## Diagrama de flujo de datos
-<img width="3608" height="728" alt="image" src="https://github.com/user-attachments/assets/c2c2c45a-16e3-493c-81a8-c907951253b0" />
-
-## Diagrama de componentes
-<img width="1536" height="1024" alt="ChatGPT Image 14 nov 2025, 16_58_28" src="https://github.com/user-attachments/assets/2b7cc78b-4f57-4ebc-8878-054e1c61fcb2" />
-
 # Other Nonfunctional Requirements
 ## Performance Requirements
 Los siguientes requerimientos de desempeño buscan asegurar una operación eficiente del sistema:
